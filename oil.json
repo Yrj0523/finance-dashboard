@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-23 15:10:48",
+  "updated": "2026-12-23 20:38:10",
   "source": "新浪财经",
   "wti": {
-    "price": 80.928,
+    "price": 81.386,
     "prevClose": 84.34,
-    "high": 80.95,
+    "high": 81.48,
     "low": 84.49
   },
   "brent": {
-    "price": 88.03,
+    "price": 88.514,
     "prevClose": 91.34,
-    "high": 88.05,
+    "high": 88.6,
     "low": 91.44
   }
 }
